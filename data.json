@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-13T05:22:28Z",
+  "generated_at": "2026-12-14T04:35:53Z",
   "currency": "USD",
   "methodology": {
     "fallback_order": [
@@ -65,7 +65,7 @@
       "affiliated": false,
       "public_metadata": {
         "source_url": "https://www.zenrows.com/pricing",
-        "observed_at": "2026-12-13T05:22:28Z",
+        "observed_at": "2026-12-14T04:35:53Z",
         "title": "Pricing Â· Zenrows. From first agent to enterprise scale.",
         "description": "Fetch, extract, batch, and operate the web through one reliable API. Start free, scale to protected sites, browser workflows, and high-volume data pipelines.",
         "price_excerpts": [
@@ -74,14 +74,14 @@
           "h Reliable web data in production. $ 58 /mo credits/month Billed monthly Everything in Build 50 concurre",
           "ded Growth Scale across your team. $ 166 /mo credits/month Billed monthly Everything in Launch 100 concur"
         ],
-        "content_sha256": "c95bdb9081abb59f12c164b8e93bcdd7593ed199ed67450f8f2e8a9ba5068f19",
+        "content_sha256": "6e8148c27be379fe62684f259b492d6f337467965a7b776ede36831444746c84",
         "http_status": 200,
-        "page_fetch_seconds": 0.339
+        "page_fetch_seconds": 0.194
       },
       "metadata_source": "live",
       "probe": {
         "ok": true,
-        "checked_at": "2026-12-13T05:22:28Z",
+        "checked_at": "2026-12-14T04:35:53Z",
         "http_status": 200
       },
       "field_sources": {
@@ -197,7 +197,7 @@
       "affiliated": false,
       "public_metadata": {
         "source_url": "https://www.scrapingbee.com/pricing/",
-        "observed_at": "2026-12-13T05:22:28Z",
+        "observed_at": "2026-12-14T04:35:53Z",
         "title": "Pricing - ScrapingBee Web Scraping API",
         "description": "Simple, transparent pricing for ScrapingBee web scraping API. Choose from Hobby, Freelance, Startup, Business, or Business + plans. Cancel anytime.",
         "price_excerpts": [
@@ -208,12 +208,12 @@
         ],
         "content_sha256": "130bdcd3f568eedbb117bb0ef881b6a85673a599278431f1bd1268e514c677aa",
         "http_status": 200,
-        "page_fetch_seconds": 0.315
+        "page_fetch_seconds": 0.271
       },
       "metadata_source": "live",
       "probe": {
         "ok": true,
-        "checked_at": "2026-12-13T05:22:28Z",
+        "checked_at": "2026-12-14T04:35:53Z",
         "http_status": 200
       },
       "field_sources": {
@@ -329,7 +329,7 @@
       "affiliated": true,
       "public_metadata": {
         "source_url": "https://www.scraperapi.com/pricing/",
-        "observed_at": "2026-12-13T05:22:27Z",
+        "observed_at": "2026-12-14T04:35:53Z",
         "title": "Compare Plans and Get Started for Free - ScraperAPI Pricing",
         "description": "Not sure which ScraperAPI plan is right for you? Quickly compare our plans to choose the one that best fits your needs and budget.",
         "price_excerpts": [
@@ -338,14 +338,14 @@
           "For low-volume scraping workflows. $149 /month $134.10 /month billed annually Start Trial 1,000,000 API",
           "me scraping workflows. $149 /month $134.10 /month billed annually Start Trial 1,000,000 API Credits 50 Conc"
         ],
-        "content_sha256": "d88aded15a4a8057843e8d5402cbed47dcea6791ddba5c2b12f6f72fb2689837",
+        "content_sha256": "77eef79bc253055f0741ea21d0d3961ef84d7e5edab4fbeb445f3abdfbfe69ef",
         "http_status": 200,
-        "page_fetch_seconds": 0.193
+        "page_fetch_seconds": 0.181
       },
       "metadata_source": "live",
       "probe": {
         "ok": true,
-        "checked_at": "2026-12-13T05:22:27Z",
+        "checked_at": "2026-12-14T04:35:53Z",
         "http_status": 200
       },
       "field_sources": {
@@ -461,7 +461,7 @@
       "affiliated": true,
       "public_metadata": {
         "source_url": "https://crawlbase.com/pricing",
-        "observed_at": "2026-12-13T05:22:28Z",
+        "observed_at": "2026-12-14T04:35:53Z",
         "title": "Pricing: One Rate Card for Every Product | Crawlbase",
         "description": "One pay as you go rate card covers the Crawling API, the Crawler, Smart AI Proxy and Cloud Storage. Pay only for successful requests. Start free.",
         "price_excerpts": [
@@ -470,14 +470,14 @@
           "me grows. Rates from $3.00 down to $0.02 per 1,000 Optional hard spend cap Billed monthly in arrears, for",
           "used Start free Subscription From $99 / mo A monthly block of credits at a lower effective rate. Usage"
         ],
-        "content_sha256": "9eb00934c5a81f1398c67dd765ef86f522fe38e77634798a155299d9b65fefa6",
+        "content_sha256": "2e95dc23e4cce3d6f097ba5bd4bb228b8585e817c9b489bc24452455fe94caeb",
         "http_status": 200,
-        "page_fetch_seconds": 1.009
+        "page_fetch_seconds": 0.4
       },
       "metadata_source": "live",
       "probe": {
         "ok": true,
-        "checked_at": "2026-12-13T05:22:28Z",
+        "checked_at": "2026-12-14T04:35:53Z",
         "http_status": 200
       },
       "field_sources": {
