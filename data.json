@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2027-01-01T20:59:59Z",
+  "generated_at": "2027-01-02T19:07:25Z",
   "currency": "USD",
   "methodology": {
     "fallback_order": [
@@ -65,7 +65,7 @@
       "affiliated": false,
       "public_metadata": {
         "source_url": "https://www.zenrows.com/pricing",
-        "observed_at": "2027-01-01T20:59:59Z",
+        "observed_at": "2027-01-02T19:07:24Z",
         "title": "Pricing Â· Zenrows. From first agent to enterprise scale.",
         "description": "Fetch, extract, batch, and operate the web through one reliable API. Start free, scale to protected sites, browser workflows, and high-volume data pipelines.",
         "price_excerpts": [
@@ -76,12 +76,12 @@
         ],
         "content_sha256": "22971b9825b770420cb0937df34fcbae3491e4e108f3d8f4d4dddd64fe5a9e87",
         "http_status": 200,
-        "page_fetch_seconds": 0.599
+        "page_fetch_seconds": 0.347
       },
       "metadata_source": "live",
       "probe": {
         "ok": true,
-        "checked_at": "2027-01-01T20:59:59Z",
+        "checked_at": "2027-01-02T19:07:24Z",
         "http_status": 200
       },
       "field_sources": {
@@ -197,7 +197,7 @@
       "affiliated": false,
       "public_metadata": {
         "source_url": "https://www.scrapingbee.com/pricing/",
-        "observed_at": "2027-01-01T20:59:59Z",
+        "observed_at": "2027-01-02T19:07:24Z",
         "title": "Pricing - ScrapingBee Web Scraping API",
         "description": "Simple, transparent pricing for ScrapingBee web scraping API. Choose from Hobby, Freelance, Startup, Business, or Business + plans. Cancel anytime.",
         "price_excerpts": [
@@ -208,12 +208,12 @@
         ],
         "content_sha256": "1a26585ee275bcd160b21133cd81d2cf9c2787dd7f28bf0bd71fe10c5cabd691",
         "http_status": 200,
-        "page_fetch_seconds": 0.344
+        "page_fetch_seconds": 0.277
       },
       "metadata_source": "live",
       "probe": {
         "ok": true,
-        "checked_at": "2027-01-01T20:59:59Z",
+        "checked_at": "2027-01-02T19:07:24Z",
         "http_status": 200
       },
       "field_sources": {
@@ -329,7 +329,7 @@
       "affiliated": true,
       "public_metadata": {
         "source_url": "https://www.scraperapi.com/pricing/",
-        "observed_at": "2027-01-01T20:59:58Z",
+        "observed_at": "2027-01-02T19:07:24Z",
         "title": "Compare Plans and Get Started for Free - ScraperAPI Pricing",
         "description": "Not sure which ScraperAPI plan is right for you? Quickly compare our plans to choose the one that best fits your needs and budget.",
         "price_excerpts": [
@@ -338,14 +338,14 @@
           "For low-volume scraping workflows. $149 /month $134.10 /month billed annually Start Trial 1,000,000 API",
           "me scraping workflows. $149 /month $134.10 /month billed annually Start Trial 1,000,000 API Credits 50 Conc"
         ],
-        "content_sha256": "449f714aaeda6e6e4237eea081c275871c43550de10deca05dd3016201ae8d03",
+        "content_sha256": "0d8ffa0d927cef432a8ebc5cb1b8e0aacc12bea2b70af5f9940266c2b4a32bf5",
         "http_status": 200,
-        "page_fetch_seconds": 0.18
+        "page_fetch_seconds": 0.336
       },
       "metadata_source": "live",
       "probe": {
         "ok": true,
-        "checked_at": "2027-01-01T20:59:58Z",
+        "checked_at": "2027-01-02T19:07:24Z",
         "http_status": 200
       },
       "field_sources": {
@@ -461,7 +461,7 @@
       "affiliated": true,
       "public_metadata": {
         "source_url": "https://crawlbase.com/pricing",
-        "observed_at": "2027-01-01T20:59:59Z",
+        "observed_at": "2027-01-02T19:07:25Z",
         "title": "Pricing: One Rate Card for Every Product | Crawlbase",
         "description": "One pay as you go rate card covers the Crawling API, the Crawler, Smart AI Proxy and Cloud Storage. Pay only for successful requests. Start free.",
         "price_excerpts": [
@@ -470,14 +470,14 @@
           "me grows. Rates from $3.00 down to $0.02 per 1,000 Optional hard spend cap Billed monthly in arrears, for",
           "used Start free Subscription From $99 / mo A monthly block of credits at a lower effective rate. Usage"
         ],
-        "content_sha256": "1f3df3eb29dbb48c78fb43cb78dbe6971faf14be76b55a9d524e456ce953175b",
+        "content_sha256": "15516a12cdc98afad4a42dbb89163ac07adb4e8f8e90477c0cb94c1310e6f89b",
         "http_status": 200,
-        "page_fetch_seconds": 0.381
+        "page_fetch_seconds": 0.437
       },
       "metadata_source": "live",
       "probe": {
         "ok": true,
-        "checked_at": "2027-01-01T20:59:59Z",
+        "checked_at": "2027-01-02T19:07:25Z",
         "http_status": 200
       },
       "field_sources": {
